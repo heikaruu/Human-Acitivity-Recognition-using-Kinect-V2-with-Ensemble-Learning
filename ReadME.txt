@@ -2,7 +2,7 @@ Pada kumpulan data di folder ini tidak ada file library yang dipakai, sehingga m
 
 CollectDataset.py adalah program untuk mengumpulkan dataset
 
-Program Training ada di folder Anew;
+Program Training ada di folder Model;
 Training dengan SVM bernama Polynomial.py
 Training dengan Dtree Bernama dtree!.py
 Training dengan ANN Bernama ANN.py 
